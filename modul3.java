@@ -22,15 +22,7 @@ enum Gender {
         this.status = status;
     }
 
-    public void displayInfo() {
-        System.out.println("Nama: " + this.nama);
-        System.out.println("Umur: " + this.umur + " tahun");
-        System.out.println("Makanan: " + this.makanan);
-        System.out.println("Jenis Kelamin: " + this.gender);
-        System.out.println("Status: " + this.status);
-        System.out.println("Apakah Hewan ini masih Hidup?: " + this.isAlive());
-    }
-
+    abstract String printData();
     public boolean isAlive(){
         if (this.status == Status.ALIVE) {
             return true;
@@ -64,13 +56,10 @@ class Kucing extends Hewan {
 
 
    @Override
-   public void displayInfo() {
-        System.out.println("Nama: " + this.nama);
-        System.out.println("Umur: " + this.umur + " tahun");
-        System.out.println("Makanan: " + this.makanan);
-        System.out.println("Jenis Kelamin: " + this.gender);
-        System.out.println("Status: " + this.status);
-        System.out.println("Apakah Hewan ini masih Hidup?: " + this.isAlive());
+   public String printData() {
+       return "Nama: " + this.nama + "\n Umur: " + this.umur + "\n tahun" + "\n Makanan: " + this.makanan + "\n Jenis Kelamin: " + this.gender
+        + "\n Status: " + this.status +
+        "\n Apakah Hewan ini masih Hidup?: " + this.isAlive();
     }
 
 }
@@ -92,13 +81,10 @@ class Anjing extends Hewan {
 
 
    @Override
-   public void displayInfo() {
-        System.out.println("Nama: " + this.nama);
-        System.out.println("Umur: " + this.umur + " tahun");
-        System.out.println("Makanan: " + this.makanan);
-        System.out.println("Jenis Kelamin: " + this.gender);
-        System.out.println("Status: " + this.status);
-        System.out.println("Apakah Hewan ini masih Hidup?: " + this.isAlive());
+   public String printData() {
+       return "Nama: " + this.nama + "\n Umur: " + this.umur + "\n tahun" + "\n Makanan: " + this.makanan + "\n Jenis Kelamin: " + this.gender
+        + "\n Status: " + this.status +
+        "\n Apakah Hewan ini masih Hidup?: " + this.isAlive();
     }
 }
 
@@ -119,13 +105,10 @@ class Bebek extends Hewan {
 
 
    @Override
-   public void displayInfo() {
-        System.out.println("Nama: " + this.nama);
-        System.out.println("Umur: " + this.umur + " tahun");
-        System.out.println("Makanan: " + this.makanan);
-        System.out.println("Jenis Kelamin: " + this.gender);
-        System.out.println("Status: " + this.status);
-        System.out.println("Apakah Hewan ini masih Hidup?: " + this.isAlive());
+   public String printData() {
+       return "Nama: " + this.nama + "\n Umur: " + this.umur + "\n tahun" + "\n Makanan: " + this.makanan + "\n Jenis Kelamin: " + this.gender
+        + "\n Status: " + this.status +
+        "\n Apakah Hewan ini masih Hidup?: " + this.isAlive();
     }
 }
 
@@ -146,13 +129,10 @@ class Kuda extends Hewan {
 
 
    @Override
-   public void displayInfo() {
-        System.out.println("Nama: " + this.nama);
-        System.out.println("Umur: " + this.umur + " tahun");
-        System.out.println("Makanan: " + this.makanan);
-        System.out.println("Jenis Kelamin: " + this.gender);
-        System.out.println("Status: " + this.status);
-        System.out.println("Apakah Hewan ini masih Hidup?: " + this.isAlive());
+   public String printData() {
+       return "Nama: " + this.nama + "\n Umur: " + this.umur + "\n tahun" + "\n Makanan: " + this.makanan + "\n Jenis Kelamin: " + this.gender
+        + "\n Status: " + this.status +
+        "\n Apakah Hewan ini masih Hidup?: " + this.isAlive();
     }
 }
 
@@ -166,25 +146,25 @@ public class modul3 {
         Bebek bebek = new Bebek("Kwek", 3, "Biji-bijian", Gender.MALE, Status.DEAD);
 
         System.out.println("Informasi Kucing");
-        kucing.displayInfo();
+        System.out.println(kucing.printData());
         kucing.printSuara();
         kucing.isMove();
         System.out.println();
 
         System.out.println("Informasi Anjing");
-        anjing.displayInfo();
+        System.out.println(anjing.printData());
         anjing.printSuara();
         anjing.isMove();
         System.out.println();
 
         System.out.println("Informasi Kuda");
-        kuda.displayInfo();
+        System.out.println(kuda.printData());
         kuda.printSuara();
         kuda.isMove();
         System.out.println();
 
         System.out.println("Informasi Bebek");
-        bebek.displayInfo();
+        System.out.println(bebek.printData());
         bebek.printSuara();
         bebek.isMove();
         System.out.println();
